@@ -1,11 +1,11 @@
 ::root {
-  --cor-fundo: #f0f2f5;
+  --cor-fundo: #151a22;
   --cor-texto: #1d1c18;
-  --cor-principal: #4a5fc1;
+  --cor-principal: #373841;
   --cor-secundaria: #364799;
   --cor-hover: #283575;
   --cor-superficie: #ffffff;
-  --cor-card: #e8ecf8;
+  --cor-card: #1f2229;
   --cor-clara: #ffffff;
   --cor-legenda: #555555;
   --cor-rodape: #2c3566;
@@ -14,8 +14,8 @@
 .tema-escuro {
   --cor-fundo: #121212;
   --cor-texto: #e4e6eb;
-  --cor-principal: #6379da;
-  --cor-secundaria: #3a488a;
+  --cor-principal: #1d254b;
+  --cor-secundaria: #15161a;
   --cor-hover: #1d1f27;
   --cor-superficie: #1e1e24;
   --cor-card: #282834;
